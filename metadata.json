@@ -1,0 +1,5 @@
+{
+  "name": "Cube Dash",
+  "description": "A Geometry Dash style cube jumping game with continuous rotation and jumping mechanics.",
+  "requestFramePermissions": []
+}
